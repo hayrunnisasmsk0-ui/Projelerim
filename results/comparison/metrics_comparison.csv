@@ -1,0 +1,4 @@
+﻿approach,n_records,accuracy,precision,recall,f1,TN,FP,FN,TP
+Model D / ML Only,30,1.0,1.0,1.0,1.0,29,0,0,1
+LLM Only,30,0.16666666666666666,0.038461538461538464,1.0,0.07407407407407407,4,25,0,1
+Hybrid (Model D kararı),30,1.0,1.0,1.0,1.0,29,0,0,1

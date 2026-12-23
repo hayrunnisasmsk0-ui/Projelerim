@@ -1,0 +1,736 @@
+{
+  "created_at": "2026-12-12T16:44:41.235143+03:00",
+  "experiment": "LLM Only validation pilot",
+  "model": "gemma4:12b",
+  "validation_path": "data/processed/validation.csv",
+  "sample_size_requested": 30,
+  "sample_size_completed": 30,
+  "sample_size_attempted": 30,
+  "sample_random_state": 42,
+  "sample_class_distribution": {
+    "0": 29,
+    "1": 1
+  },
+  "inference_order": "sequential",
+  "request_settings": {
+    "temperature": 0.0,
+    "context_length": 2048,
+    "max_output_tokens": 128,
+    "think": false,
+    "streaming": false
+  },
+  "feature_columns_sent_to_llm": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "target_column_not_sent_to_llm": "Machine failure",
+  "model_installed": true,
+  "ollama_list": {
+    "exit_code": 0,
+    "output": "NAME          ID              SIZE      MODIFIED       \ngemma4:12b    c7597fc90b86    7.7 GB    50 minutes ago    \nqwen2.5:3b    357c53fb659c    1.9 GB    7 days ago"
+  },
+  "pre_test_memory": {
+    "memory_pressure": {
+      "exit_code": 0,
+      "output": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 470006 \nPages purgeable: 6708 \nPages purged: 46302 \n\nSwap I/O:\nSwapins: 0 \nSwapouts: 0 \n\nPage Q counts:\nPages active: 174053 \nPages inactive: 160830 \nPages speculative: 12595 \nPages throttled: 0 \nPages wired down: 104921 \n\nCompressor Stats:\nPages used by compressor: 89621 \nPages decompressed: 607985 \nPages compressed: 846299 \n\nFile I/O:\nPageins: 1101654 \nPageouts: 2588 \n\nSystem-wide memory free percentage: 80%"
+    },
+    "swap_usage": {
+      "exit_code": 0,
+      "output": "vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)"
+    }
+  },
+  "system_free_memory_percent": 80,
+  "records": [
+    {
+      "sample_index": 1,
+      "validation_row_index": 1129,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "M",
+        "Air temperature [K]": 302.3,
+        "Process temperature [K]": 311.0,
+        "Rotational speed [rpm]": 1578,
+        "Torque [Nm]": 33.5,
+        "Tool wear [min]": 158
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 158 olarak ölçülmüştür ve bu değer yüksek aşınma seviyesini işaret etmektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 10.254700957999999,
+      "prompt_eval_count": 210,
+      "eval_count": 46,
+      "python_request_seconds": 10.259489292
+    },
+    {
+      "sample_index": 2,
+      "validation_row_index": 255,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "M",
+        "Air temperature [K]": 299.1,
+        "Process temperature [K]": 308.7,
+        "Rotational speed [rpm]": 2008,
+        "Torque [Nm]": 20.3,
+        "Tool wear [min]": 178
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (178 min) is high and the process temperature (308.7 K) is significantly higher than the air temperature (299.1 K), indicating potential overheating and component degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 5.829853375000001,
+      "prompt_eval_count": 210,
+      "eval_count": 62,
+      "python_request_seconds": 5.833839166000001
+    },
+    {
+      "sample_index": 3,
+      "validation_row_index": 474,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 299.9,
+        "Process temperature [K]": 309.3,
+        "Rotational speed [rpm]": 1471,
+        "Torque [Nm]": 41.8,
+        "Tool wear [min]": 109
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (109 min) is high and the process temperature (309.3 K) is significantly higher than the air temperature (299.9 K), indicating potential overheating and component degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 5.27539075,
+      "prompt_eval_count": 210,
+      "eval_count": 62,
+      "python_request_seconds": 5.280169959000002
+    },
+    {
+      "sample_index": 4,
+      "validation_row_index": 887,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 297.0,
+        "Process temperature [K]": 308.1,
+        "Rotational speed [rpm]": 1455,
+        "Torque [Nm]": 43.5,
+        "Tool wear [min]": 122
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (122 min) is high and the process temperature (308.1 K) is significantly higher than the ambient air temperature (297.0 K), indicating potential overheating and component degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 5.332073666000003,
+      "prompt_eval_count": 210,
+      "eval_count": 63,
+      "python_request_seconds": 5.336178292
+    },
+    {
+      "sample_index": 5,
+      "validation_row_index": 481,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "M",
+        "Air temperature [K]": 295.3,
+        "Process temperature [K]": 305.8,
+        "Rotational speed [rpm]": 1589,
+        "Torque [Nm]": 36.2,
+        "Tool wear [min]": 184
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 184 olarak ölçülmüştür, bu da aşınmanın kritik seviyeye ulaştığını ve olası bir arıza riskini göstermektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 5.263603082999996,
+      "prompt_eval_count": 210,
+      "eval_count": 58,
+      "python_request_seconds": 5.267755375000004
+    },
+    {
+      "sample_index": 6,
+      "validation_row_index": 766,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "M",
+        "Air temperature [K]": 299.5,
+        "Process temperature [K]": 310.7,
+        "Rotational speed [rpm]": 1424,
+        "Torque [Nm]": 41.3,
+        "Tool wear [min]": 101
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 101 ile yüksek bir seviyededir ve bu durum aşınma kaynaklı bir arıza riskine işaret etmektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 4.2202452080000015,
+      "prompt_eval_count": 210,
+      "eval_count": 51,
+      "python_request_seconds": 4.224458958
+    },
+    {
+      "sample_index": 7,
+      "validation_row_index": 830,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "H",
+        "Air temperature [K]": 300.6,
+        "Process temperature [K]": 311.7,
+        "Rotational speed [rpm]": 1535,
+        "Torque [Nm]": 33.3,
+        "Tool wear [min]": 92
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (92 min) is high and the process temperature (311.7 K) is significantly elevated compared to the ambient air temperature (300.6 K), indicating potential overheating and component degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 5.505924083000004,
+      "prompt_eval_count": 209,
+      "eval_count": 63,
+      "python_request_seconds": 5.510834541999998
+    },
+    {
+      "sample_index": 8,
+      "validation_row_index": 792,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 297.3,
+        "Process temperature [K]": 308.2,
+        "Rotational speed [rpm]": 1896,
+        "Torque [Nm]": 24.4,
+        "Tool wear [min]": 47
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 47 olarak ölçülmüştür, bu da aşınmanın ilerlediğini ve potansiyel bir arıza riskini göstermektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 4.652590457999999,
+      "prompt_eval_count": 209,
+      "eval_count": 55,
+      "python_request_seconds": 4.657265582999997
+    },
+    {
+      "sample_index": 9,
+      "validation_row_index": 351,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "M",
+        "Air temperature [K]": 301.1,
+        "Process temperature [K]": 311.1,
+        "Rotational speed [rpm]": 2089,
+        "Torque [Nm]": 19.8,
+        "Tool wear [min]": 162
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 162 olarak ölçülmüştür, bu da aşınmanın kritik seviyeye ulaştığını ve olası bir arıza riskini göstermektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 5.114725083000003,
+      "prompt_eval_count": 210,
+      "eval_count": 58,
+      "python_request_seconds": 5.118565583000006
+    },
+    {
+      "sample_index": 10,
+      "validation_row_index": 281,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 302.1,
+        "Process temperature [K]": 311.4,
+        "Rotational speed [rpm]": 1686,
+        "Torque [Nm]": 30.9,
+        "Tool wear [min]": 106
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (106 min) is high and the process temperature (311.4 K) is significantly elevated compared to the ambient air temperature (302.1 K), indicating potential overheating and tool degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 5.5722222079999995,
+      "prompt_eval_count": 210,
+      "eval_count": 64,
+      "python_request_seconds": 5.576280708999995
+    },
+    {
+      "sample_index": 11,
+      "validation_row_index": 1161,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 302.7,
+        "Process temperature [K]": 312.4,
+        "Rotational speed [rpm]": 1360,
+        "Torque [Nm]": 47.8,
+        "Tool wear [min]": 11
+      },
+      "attempt_status": "success",
+      "predicted_failure": false,
+      "reason": "Sensör değerleri (sıcaklık, devir ve tork) normal çalışma aralığında görünmekte ve takım aşınması (Tool wear) 11 dakika ile oldukça düşük bir seviyededir.",
+      "validation_error": null,
+      "request_duration_seconds": 5.008414250000001,
+      "prompt_eval_count": 209,
+      "eval_count": 63,
+      "python_request_seconds": 5.013953375000007
+    },
+    {
+      "sample_index": 12,
+      "validation_row_index": 1256,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "M",
+        "Air temperature [K]": 298.6,
+        "Process temperature [K]": 310.1,
+        "Rotational speed [rpm]": 1458,
+        "Torque [Nm]": 41.9,
+        "Tool wear [min]": 61
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 61 olarak ölçülmüştür ve bu değer yüksek aşınma seviyesine işaret etmektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 3.8748231670000024,
+      "prompt_eval_count": 209,
+      "eval_count": 45,
+      "python_request_seconds": 3.8793752919999918
+    },
+    {
+      "sample_index": 13,
+      "validation_row_index": 132,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 302.6,
+        "Process temperature [K]": 312.2,
+        "Rotational speed [rpm]": 1377,
+        "Torque [Nm]": 45.5,
+        "Tool wear [min]": 54
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 54 olarak ölçülmüştür ve bu değer yüksek aşınma seviyesine işaret etmektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 3.8032922499999984,
+      "prompt_eval_count": 209,
+      "eval_count": 45,
+      "python_request_seconds": 3.8071340420000013
+    },
+    {
+      "sample_index": 14,
+      "validation_row_index": 396,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "H",
+        "Air temperature [K]": 300.5,
+        "Process temperature [K]": 311.7,
+        "Rotational speed [rpm]": 1454,
+        "Torque [Nm]": 50.3,
+        "Tool wear [min]": 175
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (175 min) is high and the process temperature (311.7 K) is significantly elevated compared to the ambient air temperature (300.5 K), indicating potential overheating and component degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 5.317803624999996,
+      "prompt_eval_count": 210,
+      "eval_count": 64,
+      "python_request_seconds": 5.322337583999996
+    },
+    {
+      "sample_index": 15,
+      "validation_row_index": 1445,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 301.5,
+        "Process temperature [K]": 310.7,
+        "Rotational speed [rpm]": 1423,
+        "Torque [Nm]": 44.0,
+        "Tool wear [min]": 222
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (222 min) is high and the process temperature (310.7 K) is elevated relative to the air temperature (301.5 K), indicating potential mechanical strain or degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 5.32931291700001,
+      "prompt_eval_count": 210,
+      "eval_count": 62,
+      "python_request_seconds": 5.334496916999996
+    },
+    {
+      "sample_index": 16,
+      "validation_row_index": 1165,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "M",
+        "Air temperature [K]": 298.9,
+        "Process temperature [K]": 309.3,
+        "Rotational speed [rpm]": 1581,
+        "Torque [Nm]": 30.7,
+        "Tool wear [min]": 65
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 65 olarak ölçülmüştür, bu da aşınmanın kritik seviyeye ulaştığını ve olası bir arıza riskini göstermektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 4.598031249999991,
+      "prompt_eval_count": 209,
+      "eval_count": 57,
+      "python_request_seconds": 4.602768957999999
+    },
+    {
+      "sample_index": 17,
+      "validation_row_index": 123,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "M",
+        "Air temperature [K]": 297.9,
+        "Process temperature [K]": 309.0,
+        "Rotational speed [rpm]": 1970,
+        "Torque [Nm]": 21.6,
+        "Tool wear [min]": 37
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 37 olarak ölçülmüştür; bu değer, aşınma sınırına yakın bir kullanım süresini işaret etmektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 4.202449584000007,
+      "prompt_eval_count": 209,
+      "eval_count": 50,
+      "python_request_seconds": 4.203633041999993
+    },
+    {
+      "sample_index": 18,
+      "validation_row_index": 898,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "H",
+        "Air temperature [K]": 298.5,
+        "Process temperature [K]": 307.9,
+        "Rotational speed [rpm]": 1260,
+        "Torque [Nm]": 54.2,
+        "Tool wear [min]": 141
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 141 olarak ölçülmüştür ve bu değer yüksek aşınma seviyesini işaret etmektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 4.385503917000008,
+      "prompt_eval_count": 210,
+      "eval_count": 46,
+      "python_request_seconds": 4.390185875
+    },
+    {
+      "sample_index": 19,
+      "validation_row_index": 1224,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 301.4,
+        "Process temperature [K]": 311.1,
+        "Rotational speed [rpm]": 1462,
+        "Torque [Nm]": 37.1,
+        "Tool wear [min]": 41
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (41 min) is high and the process temperature (311.1 K) is elevated relative to the air temperature (301.4 K), indicating potential overheating and tool degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 4.844073332999997,
+      "prompt_eval_count": 209,
+      "eval_count": 61,
+      "python_request_seconds": 4.8486532919999945
+    },
+    {
+      "sample_index": 20,
+      "validation_row_index": 1076,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "M",
+        "Air temperature [K]": 302.5,
+        "Process temperature [K]": 310.4,
+        "Rotational speed [rpm]": 1581,
+        "Torque [Nm]": 32.7,
+        "Tool wear [min]": 181
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 181 olarak ölçülmüştür, bu da aşınmanın kritik seviyeye ulaştığını ve olası bir arıza riskini göstermektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 5.358809209,
+      "prompt_eval_count": 210,
+      "eval_count": 58,
+      "python_request_seconds": 5.362882749999997
+    },
+    {
+      "sample_index": 21,
+      "validation_row_index": 1339,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "M",
+        "Air temperature [K]": 301.8,
+        "Process temperature [K]": 310.7,
+        "Rotational speed [rpm]": 1309,
+        "Torque [Nm]": 43.3,
+        "Tool wear [min]": 68
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (68 min) is high and the process temperature (310.7 K) is elevated relative to the air temperature (301.8 K), indicating potential overheating and tool degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 4.7844122910000095,
+      "prompt_eval_count": 209,
+      "eval_count": 61,
+      "python_request_seconds": 4.788872417000007
+    },
+    {
+      "sample_index": 22,
+      "validation_row_index": 1158,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "H",
+        "Air temperature [K]": 300.9,
+        "Process temperature [K]": 312.0,
+        "Rotational speed [rpm]": 1397,
+        "Torque [Nm]": 42.7,
+        "Tool wear [min]": 212
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (212 min) is high and the process temperature (312.0 K) is elevated relative to the air temperature (300.9 K), indicating potential overheating and component degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 5.330757458000008,
+      "prompt_eval_count": 210,
+      "eval_count": 62,
+      "python_request_seconds": 5.335491958000006
+    },
+    {
+      "sample_index": 23,
+      "validation_row_index": 337,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "M",
+        "Air temperature [K]": 298.9,
+        "Process temperature [K]": 309.8,
+        "Rotational speed [rpm]": 1836,
+        "Torque [Nm]": 22.8,
+        "Tool wear [min]": 18
+      },
+      "attempt_status": "success",
+      "predicted_failure": false,
+      "reason": "Sensör değerleri (sıcaklık, devir, tork ve aşınma süresi) normal çalışma aralığında görünmektedir; herhangi bir aşırı ısınma veya kritik aşınma belirtisi saptanmamıştır.",
+      "validation_error": null,
+      "request_duration_seconds": 5.370128667000003,
+      "prompt_eval_count": 209,
+      "eval_count": 66,
+      "python_request_seconds": 5.374171750000002
+    },
+    {
+      "sample_index": 24,
+      "validation_row_index": 824,
+      "true_label": 1,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 301.8,
+        "Process temperature [K]": 310.2,
+        "Rotational speed [rpm]": 2825,
+        "Torque [Nm]": 5.8,
+        "Tool wear [min]": 215
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (215 min) is high and the process temperature (310.2 K) is elevated relative to the air temperature (301.8 K), indicating potential mechanical strain or degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 5.380628916000006,
+      "prompt_eval_count": 209,
+      "eval_count": 62,
+      "python_request_seconds": 5.384235375000003
+    },
+    {
+      "sample_index": 25,
+      "validation_row_index": 89,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 301.0,
+        "Process temperature [K]": 310.9,
+        "Rotational speed [rpm]": 1492,
+        "Torque [Nm]": 44.6,
+        "Tool wear [min]": 15
+      },
+      "attempt_status": "success",
+      "predicted_failure": false,
+      "reason": "Sensör değerleri (sıcaklık, devir ve tork) normal çalışma aralığında görünmekte ve aşınma süresi (15 dk) oldukça düşüktür.",
+      "validation_error": null,
+      "request_duration_seconds": 4.531522666000015,
+      "prompt_eval_count": 209,
+      "eval_count": 58,
+      "python_request_seconds": 4.535788583000013
+    },
+    {
+      "sample_index": 26,
+      "validation_row_index": 21,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 303.8,
+        "Process temperature [K]": 313.1,
+        "Rotational speed [rpm]": 1422,
+        "Torque [Nm]": 42.4,
+        "Tool wear [min]": 152
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 152 olarak ölçülmüştür, bu da aşınmanın kritik seviyeye ulaştığını ve olası bir arızaya işaret ettiğini göstermektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 5.1792227079999975,
+      "prompt_eval_count": 210,
+      "eval_count": 60,
+      "python_request_seconds": 5.182978415999997
+    },
+    {
+      "sample_index": 27,
+      "validation_row_index": 985,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 301.1,
+        "Process temperature [K]": 310.1,
+        "Rotational speed [rpm]": 1489,
+        "Torque [Nm]": 45.8,
+        "Tool wear [min]": 42
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 42 olarak ölçülmüştür ve bu değer, makinenin aşınma sınırına yaklaştığını göstermektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 4.694971124999995,
+      "prompt_eval_count": 209,
+      "eval_count": 51,
+      "python_request_seconds": 4.700616582999999
+    },
+    {
+      "sample_index": 28,
+      "validation_row_index": 1281,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "H",
+        "Air temperature [K]": 298.6,
+        "Process temperature [K]": 309.4,
+        "Rotational speed [rpm]": 1362,
+        "Torque [Nm]": 45.3,
+        "Tool wear [min]": 56
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear (56 min) is high and the process temperature (309.4 K) is significantly higher than the air temperature (298.6 K), indicating potential overheating and component degradation.",
+      "validation_error": null,
+      "request_duration_seconds": 4.974362750000012,
+      "prompt_eval_count": 209,
+      "eval_count": 61,
+      "python_request_seconds": 4.9801888340000176
+    },
+    {
+      "sample_index": 29,
+      "validation_row_index": 1386,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 297.7,
+        "Process temperature [K]": 307.2,
+        "Rotational speed [rpm]": 1668,
+        "Torque [Nm]": 32.7,
+        "Tool wear [min]": 31
+      },
+      "attempt_status": "success",
+      "predicted_failure": false,
+      "reason": "Sensör değerleri (sıcaklık, devir, tork ve aşınma süresi) normal çalışma aralığında görünmektedir; herhangi bir aşırı ısınma veya kritik aşınma belirtisi saptanmamıştır.",
+      "validation_error": null,
+      "request_duration_seconds": 5.697594458999987,
+      "prompt_eval_count": 209,
+      "eval_count": 66,
+      "python_request_seconds": 5.701751250000001
+    },
+    {
+      "sample_index": 30,
+      "validation_row_index": 1381,
+      "true_label": 0,
+      "sensor_input": {
+        "Type": "L",
+        "Air temperature [K]": 299.4,
+        "Process temperature [K]": 309.3,
+        "Rotational speed [rpm]": 1377,
+        "Torque [Nm]": 43.6,
+        "Tool wear [min]": 28
+      },
+      "attempt_status": "success",
+      "predicted_failure": true,
+      "reason": "Tool wear [min] değeri 28 olarak ölçülmüştür ve bu değer, makinenin aşınma sınırına yaklaştığını göstermektedir.",
+      "validation_error": null,
+      "request_duration_seconds": 4.249834624999977,
+      "prompt_eval_count": 209,
+      "eval_count": 51,
+      "python_request_seconds": 4.25353312499999
+    }
+  ],
+  "metrics": {
+    "n_scored": 30,
+    "accuracy": 0.16666666666666666,
+    "precision": 0.038461538461538464,
+    "recall": 1.0,
+    "f1": 0.07407407407407407,
+    "confusion_matrix_labels_0_1": [
+      [
+        4,
+        25
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "confusion_matrix_order": [
+      [
+        "TN",
+        "FP"
+      ],
+      [
+        "FN",
+        "TP"
+      ]
+    ]
+  },
+  "successful_inferences": 30,
+  "failed_inferences": 0,
+  "unattempted_records": 0,
+  "total_elapsed_seconds": 154.8917745,
+  "mean_request_seconds": 5.131242601300001,
+  "total_prompt_tokens": 6284,
+  "total_output_tokens": 1731,
+  "status": "completed_30_records",
+  "error": null,
+  "note": "LLM tahminleri doğrulanmış teşhis değildir; test verisi kullanılmaz.",
+  "latest_memory_observation": {
+    "memory_pressure": {
+      "exit_code": 0,
+      "output": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 39708 \nPages purgeable: 26 \nPages purged: 94095 \n\nSwap I/O:\nSwapins: 18801 \nSwapouts: 78764 \n\nPage Q counts:\nPages active: 86282 \nPages inactive: 82670 \nPages speculative: 2872 \nPages throttled: 0 \nPages wired down: 594598 \n\nCompressor Stats:\nPages used by compressor: 205979 \nPages decompressed: 1422864 \nPages compressed: 2277646 \n\nFile I/O:\nPageins: 1634406 \nPageouts: 3216 \n\nSystem-wide memory free percentage: 20%"
+    },
+    "swap_usage": {
+      "exit_code": 0,
+      "output": "vm.swapusage: total = 2048.00M  used = 942.69M  free = 1105.31M  (encrypted)"
+    }
+  },
+  "post_test_memory": {
+    "memory_pressure": {
+      "exit_code": 0,
+      "output": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 39059 \nPages purgeable: 58 \nPages purged: 94095 \n\nSwap I/O:\nSwapins: 18801 \nSwapouts: 78764 \n\nPage Q counts:\nPages active: 86271 \nPages inactive: 82728 \nPages speculative: 3388 \nPages throttled: 0 \nPages wired down: 595075 \n\nCompressor Stats:\nPages used by compressor: 205500 \nPages decompressed: 1423361 \nPages compressed: 2277646 \n\nFile I/O:\nPageins: 1634421 \nPageouts: 3216 \n\nSystem-wide memory free percentage: 20%"
+    },
+    "swap_usage": {
+      "exit_code": 0,
+      "output": "vm.swapusage: total = 2048.00M  used = 942.69M  free = 1105.31M  (encrypted)"
+    }
+  }
+}

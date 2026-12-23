@@ -1,0 +1,17 @@
+model,encoded_feature,original_feature,mdi_importance
+Model A,type__Type_H,Type,0.005779206654661655
+Model A,type__Type_L,Type,0.011102933843519734
+Model A,type__Type_M,Type,0.00731432904081491
+Model A,numeric__Air temperature [K],Air temperature [K],0.12140962867906323
+Model A,numeric__Process temperature [K],Process temperature [K],0.11915340984294165
+Model A,numeric__Rotational speed [rpm],Rotational speed [rpm],0.24051487910380498
+Model A,numeric__Torque [Nm],Torque [Nm],0.323618435503472
+Model A,numeric__Tool wear [min],Tool wear [min],0.17110717733172184
+Model D,type__Type_H,Type,0.0077998092932117
+Model D,type__Type_L,Type,0.013392344820340702
+Model D,type__Type_M,Type,0.008507088023775432
+Model D,numeric__Air temperature [K],Air temperature [K],0.12016172136459756
+Model D,numeric__Process temperature [K],Process temperature [K],0.1331235037988304
+Model D,numeric__Rotational speed [rpm],Rotational speed [rpm],0.2135130941641384
+Model D,numeric__Torque [Nm],Torque [Nm],0.3463921635362784
+Model D,numeric__Tool wear [min],Tool wear [min],0.1571102749988274

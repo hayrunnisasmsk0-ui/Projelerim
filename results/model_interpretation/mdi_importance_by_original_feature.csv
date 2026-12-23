@@ -1,0 +1,13 @@
+model,feature,mdi_importance
+Model A,Air temperature [K],0.12140962867906323
+Model A,Process temperature [K],0.11915340984294165
+Model A,Rotational speed [rpm],0.24051487910380498
+Model A,Tool wear [min],0.17110717733172184
+Model A,Torque [Nm],0.323618435503472
+Model A,Type,0.024196469538996297
+Model D,Air temperature [K],0.12016172136459756
+Model D,Process temperature [K],0.1331235037988304
+Model D,Rotational speed [rpm],0.2135130941641384
+Model D,Tool wear [min],0.1571102749988274
+Model D,Torque [Nm],0.3463921635362784
+Model D,Type,0.029699242137327834

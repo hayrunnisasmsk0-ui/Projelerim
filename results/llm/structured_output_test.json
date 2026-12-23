@@ -1,0 +1,93 @@
+{
+  "test_timestamp": "2026-12-12T16:40:07.567306+03:00",
+  "model": "gemma4:12b",
+  "synthetic_input": {
+    "Type": "H",
+    "Air temperature [K]": 302.4,
+    "Process temperature [K]": 311.9,
+    "Rotational speed [rpm]": 1450,
+    "Torque [Nm]": 41.0,
+    "Tool wear [min]": 175
+  },
+  "request_settings": {
+    "temperature": 0.0,
+    "context_length": 2048,
+    "max_output_tokens": 256,
+    "think": false,
+    "streaming": false
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "risk_level": {
+        "type": "string",
+        "enum": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "reason": {
+        "type": "string"
+      },
+      "maintenance_recommendation": {
+        "type": "string"
+      },
+      "requires_human_review": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "risk_level",
+      "reason",
+      "maintenance_recommendation",
+      "requires_human_review"
+    ],
+    "additionalProperties": false
+  },
+  "pre_test_memory": {
+    "memory_pressure": {
+      "exit_code": 0,
+      "output": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 3885 \nPages purgeable: 7876 \nPages purged: 20043 \n\nSwap I/O:\nSwapins: 0 \nSwapouts: 0 \n\nPage Q counts:\nPages active: 450985 \nPages inactive: 438490 \nPages speculative: 11590 \nPages throttled: 0 \nPages wired down: 104354 \n\nCompressor Stats:\nPages used by compressor: 2682 \nPages decompressed: 2455 \nPages compressed: 10847 \n\nFile I/O:\nPageins: 538247 \nPageouts: 1954 \n\nSystem-wide memory free percentage: 89%"
+    },
+    "swap_usage": {
+      "exit_code": 0,
+      "output": "vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)"
+    }
+  },
+  "system_free_memory_percent": 89,
+  "inference_started": true,
+  "inference_success": true,
+  "validation_success": true,
+  "validated_output": {
+    "risk_level": "low",
+    "reason": "The synthetic sensor values for temperature, rotational speed, and torque appear to be within standard operating parameters for a typical industrial motor or processing unit. No immediate anomalies are detected.",
+    "maintenance_recommendation": "Continue routine monitoring. No immediate corrective action is required based on current data.",
+    "requires_human_review": true
+  },
+  "latency_and_token_metadata": {
+    "prompt_eval_count": 159,
+    "eval_count": 90,
+    "total_duration_seconds": 14.639226917,
+    "load_duration_seconds": 4.728405417,
+    "prompt_eval_duration_seconds": 2.214645709,
+    "eval_duration_seconds": 7.684134666,
+    "python_request_duration_seconds": 14.654599958
+  },
+  "generation_tokens_per_second": 11.712444395101912,
+  "post_test_memory": {
+    "memory_pressure": {
+      "exit_code": 0,
+      "output": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 25044 \nPages purgeable: 396 \nPages purged: 27355 \n\nSwap I/O:\nSwapins: 0 \nSwapouts: 0 \n\nPage Q counts:\nPages active: 115807 \nPages inactive: 105594 \nPages speculative: 9306 \nPages throttled: 0 \nPages wired down: 626437 \n\nCompressor Stats:\nPages used by compressor: 129828 \nPages decompressed: 499253 \nPages compressed: 834574 \n\nFile I/O:\nPageins: 1033132 \nPageouts: 2070 \n\nSystem-wide memory free percentage: 25%"
+    },
+    "swap_usage": {
+      "exit_code": 0,
+      "output": "vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)"
+    }
+  },
+  "error": null,
+  "diagnostic_note": "LLM çıktısı doğrulanmış makine arızası teşhisi değildir.",
+  "experiment_status": "completed_and_schema_valid",
+  "python_wall_time_seconds": 14.661213334,
+  "completed_timestamp": "2026-12-12T16:40:22.252346+03:00"
+}

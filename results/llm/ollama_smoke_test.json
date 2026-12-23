@@ -1,0 +1,69 @@
+{
+  "test_timestamp": "2026-12-12T16:08:52.675300+03:00",
+  "model_name": "gemma4:12b",
+  "ollama_version": "0.40.21",
+  "model_installed": true,
+  "model_details": {
+    "name": "gemma4:12b",
+    "model": "gemma4:12b",
+    "modified_at": "2026-12-12T15:58:34.860664473+03:00",
+    "size": 7714091504,
+    "digest": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+    "details": {
+      "parent_model": "",
+      "format": "safetensors",
+      "family": "",
+      "families": null,
+      "parameter_size": "",
+      "quantization_level": "",
+      "runner": "mlx"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "audio",
+      "tools",
+      "thinking"
+    ]
+  },
+  "prompts": {
+    "system": "You are a helpful assistant. Answer briefly and clearly in Turkish.",
+    "user": "Makine öğrenmesi nedir? Bir üretim işletmesinden kısa bir örnek ver."
+  },
+  "model_response": "",
+  "inference_success": false,
+  "latency_and_token_metadata": {
+    "prompt_eval_count": 45,
+    "eval_count": 100,
+    "total_duration_seconds": 15.668707417,
+    "load_duration_seconds": 6.620072667,
+    "prompt_eval_duration_seconds": 2.260796167,
+    "eval_duration_seconds": 6.777251792,
+    "request_duration_seconds": 15.691682584
+  },
+  "generation_tokens_per_second": 14.755243433340036,
+  "python_total_request_seconds": 15.691682584,
+  "hardware": {
+    "computer": "MacBook Air",
+    "chip": "Apple M2",
+    "unified_memory_gb": 16,
+    "macos": "15.3.2"
+  },
+  "memory_before": {
+    "command_exit_code": 0,
+    "output": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 10419 \nPages purgeable: 3734 \nPages purged: 472422 \n\nSwap I/O:\nSwapins: 0 \nSwapouts: 0 \n\nPage Q counts:\nPages active: 334882 \nPages inactive: 331120 \nPages speculative: 1595 \nPages throttled: 0 \nPages wired down: 114131 \n\nCompressor Stats:\nPages used by compressor: 219924 \nPages decompressed: 1081241 \nPages compressed: 1888829 \n\nFile I/O:\nPageins: 1626595 \nPageouts: 26788 \n\nSystem-wide memory free percentage: 66%"
+  },
+  "memory_after": {
+    "command_exit_code": 0,
+    "output": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 18801 \nPages purgeable: 1899 \nPages purged: 476579 \n\nSwap I/O:\nSwapins: 4899 \nSwapouts: 224064 \n\nPage Q counts:\nPages active: 110921 \nPages inactive: 103682 \nPages speculative: 6627 \nPages throttled: 0 \nPages wired down: 629980 \n\nCompressor Stats:\nPages used by compressor: 142042 \nPages decompressed: 1736280 \nPages compressed: 2924200 \n\nFile I/O:\nPageins: 2135794 \nPageouts: 26969 \n\nSystem-wide memory free percentage: 23%"
+  },
+  "ollama_ps_after": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER    UNTIL              \ngemma4:12b    c7597fc90b86    7.7 GB    100% GPU     2048       mlx       4 minutes from now",
+  "error": "Ollama API isteği tamamlandı; ancak message.content boş döndü. Tek-inference sınırı nedeniyle yeniden denenmedi.",
+  "model_details_cli": {
+    "exit_code": 0,
+    "output": "Model\n    architecture        gemma4_unified     \n    parameters          12.4B              \n    context length      262144             \n    embedding length    3840               \n    quantization        nvfp4              \n    requires            0.31.0             \n    renderer            gemma4-large       \n    parser              gemma4             \n    template source     renderer_parser    \n\n  Capabilities\n    completion     \n    vision         \n    audio          \n    tools          \n    thinking       \n        levels     false, true    \n        default    true           \n\n  Parameters\n    top_p          0.95    \n    temperature    1       \n    top_k          64      \n\n  License\n    Apache License               \n    Version 2.0, January 2004    \n    ..."
+  },
+  "completed_timestamp": "2026-12-12T16:09:08.555253+03:00",
+  "api_request_completed": true,
+  "inference_status": "api_completed_but_no_visible_text_response"
+}

@@ -1,0 +1,3 @@
+model,solver,max_iter,fit_seconds,convergence_warning,warning_details
+Model LR-A,lbfgs,2000,0.013331791000000037,False,
+Model LR-B,lbfgs,2000,0.05914441699999995,False,

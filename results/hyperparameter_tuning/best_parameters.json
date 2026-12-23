@@ -1,0 +1,18 @@
+{
+  "best_params": {
+    "classifier__n_estimators": 200,
+    "classifier__min_samples_split": 5,
+    "classifier__min_samples_leaf": 1,
+    "classifier__max_features": "log2",
+    "classifier__max_depth": null
+  },
+  "refit_metric": "average_precision",
+  "best_cv_average_precision": 0.7598218814337905,
+  "best_cv_f1": 0.6579516063387031,
+  "n_iter": 30,
+  "parameter_combinations_total": 162,
+  "cv": "StratifiedKFold(n_splits=3, shuffle=True, random_state=42)",
+  "random_state": 42,
+  "search_duration_seconds": 11.000670417,
+  "total_duration_seconds": 11.516140917000001
+}

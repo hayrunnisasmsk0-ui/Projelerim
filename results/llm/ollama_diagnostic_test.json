@@ -1,0 +1,64 @@
+{
+  "test_timestamp": "2026-12-12T16:18:53.739827+03:00",
+  "ollama_version": "0.40.21",
+  "model": "gemma4:12b",
+  "request_settings": {
+    "temperature": 0,
+    "context_length": 2048,
+    "max_output_tokens": 256,
+    "streaming": false,
+    "thinking_setting": "unchanged; not explicitly set"
+  },
+  "prompts": {
+    "system": "You are a helpful assistant. Answer briefly and clearly in Turkish.",
+    "user": "Makine öğrenmesi nedir? Bir üretim işletmesinden kısa bir örnek ver."
+  },
+  "pre_test_memory": {
+    "memory_pressure": {
+      "exit_code": 0,
+      "output": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 356192 \nPages purgeable: 9488 \nPages purged: 503543 \n\nSwap I/O:\nSwapins: 22948 \nSwapouts: 224064 \n\nPage Q counts:\nPages active: 234007 \nPages inactive: 214859 \nPages speculative: 18213 \nPages throttled: 0 \nPages wired down: 116702 \n\nCompressor Stats:\nPages used by compressor: 72029 \nPages decompressed: 2234793 \nPages compressed: 3372238 \n\nFile I/O:\nPageins: 2212681 \nPageouts: 27867 \n\nSystem-wide memory free percentage: 81%"
+    },
+    "swap_usage": {
+      "exit_code": 0,
+      "output": "vm.swapusage: total = 4096.00M  used = 3156.75M  free = 939.25M  (encrypted)"
+    }
+  },
+  "api_request_completed": true,
+  "inference_success": false,
+  "diagnostic": {
+    "model": "gemma4:12b",
+    "api_request_completed": true,
+    "visible_content": "",
+    "content_status": "empty_content",
+    "thinking_present": true,
+    "thinking_character_count": 1140,
+    "done": true,
+    "done_reason": "length",
+    "prompt_eval_count": 45,
+    "eval_count": 256,
+    "total_duration": 21.93474,
+    "load_duration": 4.527994,
+    "prompt_eval_duration": 0.690199542,
+    "eval_duration": 16.708862959,
+    "python_request_duration": 21.964658791999998,
+    "error_type": null
+  },
+  "thinking_text_saved": false,
+  "raw_api_response_saved": false,
+  "post_test_memory": {
+    "memory_pressure": {
+      "exit_code": 0,
+      "output": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 29569 \nPages purgeable: 2088 \nPages purged: 515743 \n\nSwap I/O:\nSwapins: 23335 \nSwapouts: 230788 \n\nPage Q counts:\nPages active: 104491 \nPages inactive: 99469 \nPages speculative: 4251 \nPages throttled: 0 \nPages wired down: 631668 \n\nCompressor Stats:\nPages used by compressor: 142586 \nPages decompressed: 2861283 \nPages compressed: 4202753 \n\nFile I/O:\nPageins: 2707865 \nPageouts: 28004 \n\nSystem-wide memory free percentage: 23%"
+    },
+    "swap_usage": {
+      "exit_code": 0,
+      "output": "vm.swapusage: total = 4096.00M  used = 3253.81M  free = 842.19M  (encrypted)"
+    }
+  },
+  "ollama_ps_after": {
+    "exit_code": 0,
+    "output": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER    UNTIL              \ngemma4:12b    c7597fc90b86    7.9 GB    100% GPU     2048       mlx       4 minutes from now"
+  },
+  "error": null,
+  "completed_timestamp": "2026-12-12T16:19:15.710171+03:00"
+}

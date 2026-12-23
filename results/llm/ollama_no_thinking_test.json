@@ -1,0 +1,65 @@
+{
+  "test_timestamp": "2026-12-12T16:29:54.974467+03:00",
+  "ollama_version": "0.40.21",
+  "model": "gemma4:12b",
+  "request_settings": {
+    "think": false,
+    "temperature": 0,
+    "context_length": 2048,
+    "max_output_tokens": 256,
+    "streaming": false
+  },
+  "prompts": {
+    "system": "You are a helpful assistant. Answer briefly and clearly in Turkish.",
+    "user": "Makine öğrenmesi nedir? Bir üretim işletmesinden kısa bir örnek ver."
+  },
+  "pre_test_memory": {
+    "memory_pressure": {
+      "exit_code": 0,
+      "output": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 365045 \nPages purgeable: 11467 \nPages purged: 535878 \n\nSwap I/O:\nSwapins: 29257 \nSwapouts: 230788 \n\nPage Q counts:\nPages active: 229924 \nPages inactive: 206209 \nPages speculative: 22950 \nPages throttled: 0 \nPages wired down: 118354 \n\nCompressor Stats:\nPages used by compressor: 69459 \nPages decompressed: 3070043 \nPages compressed: 4268413 \n\nFile I/O:\nPageins: 2773926 \nPageouts: 28253 \n\nSystem-wide memory free percentage: 81%"
+    },
+    "swap_usage": {
+      "exit_code": 0,
+      "output": "vm.swapusage: total = 4096.00M  used = 3165.81M  free = 930.19M  (encrypted)"
+    }
+  },
+  "api_request_completed": true,
+  "inference_success": true,
+  "diagnostic": {
+    "model": "gemma4:12b",
+    "api_request_completed": true,
+    "visible_content": "**Makine öğrenmesi (Machine Learning)**, bilgisayarların açıkça programlanmaya gerek duymadan, verilerdeki kalıpları ve kuralları analiz ederek kendi başlarına \"öğrenmesini\" sağlayan bir yapay zeka alt dalıdır.\n\n**Üretim işletmesinden kısa bir örnek:**\n\nBir fabrikada **\"Tahminleyici Bakım\" (Predictive Maintenance)** sistemi düşünün. Makine öğrenmesi modeli, üretim hattındaki bir motorun sıcaklık, titreşim ve hız verilerini sürekli analiz eder. Sistem, geçmiş verileri kullanarak motorun ne zaman arıza yapacağını önceden tahmin eder ve arıza gerçekleşmeden önce bakım ekibine uyarı gönderir. Bu sayede üretim duruşları ve maliyetli arızalar önlenmiş olur.",
+    "content_status": "successful_content",
+    "thinking_present": null,
+    "thinking_character_count": null,
+    "done": true,
+    "done_reason": "stop",
+    "prompt_eval_count": 47,
+    "eval_count": 168,
+    "total_duration": 17.317870584,
+    "load_duration": 4.624810334,
+    "prompt_eval_duration": 0.738707583,
+    "eval_duration": 11.950940292,
+    "python_request_duration": 17.337803708,
+    "error_type": null
+  },
+  "thinking_text_saved": false,
+  "raw_api_response_saved": false,
+  "post_test_memory": {
+    "memory_pressure": {
+      "exit_code": 0,
+      "output": "The system has 17179869184 (1048576 pages with a page size of 16384).\n\nStats: \nPages free: 68759 \nPages purgeable: 800 \nPages purged: 546566 \n\nSwap I/O:\nSwapins: 29856 \nSwapouts: 250048 \n\nPage Q counts:\nPages active: 99806 \nPages inactive: 97271 \nPages speculative: 1731 \nPages throttled: 0 \nPages wired down: 615868 \n\nCompressor Stats:\nPages used by compressor: 128583 \nPages decompressed: 3542072 \nPages compressed: 4940357 \n\nFile I/O:\nPageins: 3248059 \nPageouts: 28463 \n\nSystem-wide memory free percentage: 26%"
+    },
+    "swap_usage": {
+      "exit_code": 0,
+      "output": "vm.swapusage: total = 4096.00M  used = 3450.75M  free = 645.25M  (encrypted)"
+    }
+  },
+  "ollama_ps_after": {
+    "exit_code": 0,
+    "output": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER    UNTIL              \ngemma4:12b    c7597fc90b86    7.7 GB    100% GPU     2048       mlx       4 minutes from now"
+  },
+  "error": null,
+  "completed_timestamp": "2026-12-12T16:30:12.318053+03:00",
+  "generation_tokens_per_second": 14.057471286377337
+}
